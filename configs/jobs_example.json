@@ -1,0 +1,12 @@
+{
+  "start_url": "https://example.com/jobs?page=1",
+  "item_selector": "div.job-card",
+  "next_selector": "a[rel='next']",
+  "fields": {
+    "title":    {"selector": "h2.title",   "attr": "text"},
+    "company":  {"selector": ".company",   "attr": "text"},
+    "location": {"selector": ".location",  "attr": "text"},
+    "salary":   {"selector": ".salary",    "attr": "text", "regex": "[\\d,]+"},
+    "url":      {"selector": "h2.title a", "attr": "href"}
+  }
+}
