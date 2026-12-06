@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {"name": "Run pipeline once", "type": "debugpy", "request": "launch",
+     "program": "${workspaceFolder}/main.py", "args": ["run"], "console": "integratedTerminal"},
+    {"name": "Scheduler demo (every 1 min)", "type": "debugpy", "request": "launch",
+     "program": "${workspaceFolder}/main.py", "args": ["schedule", "--every-minutes", "1", "--run-now"],
+     "console": "integratedTerminal"},
+    {"name": "Test notification", "type": "debugpy", "request": "launch",
+     "program": "${workspaceFolder}/main.py", "args": ["test-notify"], "console": "integratedTerminal"},
+    {"name": "Run history", "type": "debugpy", "request": "launch",
+     "program": "${workspaceFolder}/main.py", "args": ["history"], "console": "integratedTerminal"}
+  ]
+}

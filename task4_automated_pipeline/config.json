@@ -1,0 +1,30 @@
+{
+  "site": {
+    "start_url": "https://books.toscrape.com/catalogue/page-1.html",
+    "item_selector": "article.product_pod",
+    "next_selector": "li.next > a",
+    "max_pages": 3,
+    "delay": 1.0,
+    "respect_robots": true,
+    "fields": {
+      "title":    {"selector": "h3 > a",        "attr": "title"},
+      "price":    {"selector": "p.price_color", "attr": "text", "regex": "[\\d.]+"},
+      "rating":   {"selector": "p.star-rating", "attr": "class"},
+      "in_stock": {"selector": "p.availability","attr": "text"},
+      "url":      {"selector": "h3 > a",        "attr": "href"}
+    }
+  },
+  "database_url": "sqlite:///output/pipeline.db",
+  "batch_size": 500,
+  "keep_raw_snapshots": 10,
+  "stale_lock_minutes": 120,
+  "schedule": {"mode": "daily", "at": "09:00", "every_minutes": 60, "day": "monday"},
+  "email": {
+    "enabled": true,
+    "to": ["you@example.com"],
+    "from": "",
+    "subject_prefix": "[Datheon Pipeline]",
+    "send_on": ["success", "warning", "failed"]
+  },
+  "webhook": {"enabled": false, "format": "slack"}
+}

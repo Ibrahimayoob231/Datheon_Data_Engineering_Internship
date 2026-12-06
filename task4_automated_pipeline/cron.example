@@ -1,0 +1,12 @@
+# ---- Linux / macOS (crontab -e) ---------------------------------------------
+# minute hour day month weekday  command
+# Run every day at 09:00. Use ABSOLUTE paths. Output goes to the log file too.
+0 9 * * * /path/to/task4_automated_pipeline/.venv/bin/python /path/to/task4_automated_pipeline/main.py run --trigger cron >> /path/to/task4_automated_pipeline/logs/cron.out 2>&1
+
+# Every 30 minutes:
+# */30 * * * * /path/to/.venv/bin/python /path/to/main.py run --trigger cron
+
+# ---- Windows (PowerShell, creates a daily 09:00 task) -----------------------
+# schtasks /Create /SC DAILY /ST 09:00 /TN "DatheonPipeline" /TR "\"C:\path\task4_automated_pipeline\.venv\Scripts\python.exe\" \"C:\path\task4_automated_pipeline\main.py\" run --trigger taskscheduler"
+# Run it now:   schtasks /Run /TN "DatheonPipeline"
+# Remove it:    schtasks /Delete /TN "DatheonPipeline" /F

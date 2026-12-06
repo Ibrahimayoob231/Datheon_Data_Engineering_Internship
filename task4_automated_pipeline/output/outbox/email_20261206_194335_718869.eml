@@ -1,0 +1,138 @@
+Subject:
+ [Datheon Pipeline] SUCCESS - 20 scraped, 20 new, 0 updated (2026-12-06 19:41)
+From: pipeline@localhost
+To: you@example.com
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============3921775763515201223=="
+
+--===============3921775763515201223==
+Content-Type: multipart/alternative;
+ boundary="===============7069321259425412326=="
+
+--===============7069321259425412326==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Pipeline run 05ccbd54 - SUCCESS
+Trigger : manual
+Started : 2026-12-06 19:41:01   Duration: 154.6s
+
+EXTRACT   : 20 records scraped  (snapshot: data\raw\books_20261206_194335.jso=
+n)
+TRANSFORM : 0 rejected, 0 duplicates merged
+LOAD      : 20 inserted, 0 updated, 0 unchanged
+DATABASE  : 20 books in total, 20 price-history rows added
+VERIFY    : 21/21 checks passed
+
+Stage timings:
+  extract         154.45s  ok
+  transform_load    0.10s  ok
+  verify            0.01s  ok
+  report            0.00s  ok
+
+Full run log attached. Persistent log: logs/pipeline.log
+
+--===============7069321259425412326==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<div style=3D'font-family:Segoe UI,Arial,sans-serif;max-width:560px'><h2 styl=
+e=3D'margin-bottom:0'>Pipeline run <code>05ccbd54</code></h2><p style=3D'marg=
+in-top:4px'><span style=3D'background:#1a7f37;color:#fff;padding:2px 10px;bor=
+der-radius:10px;font-size:13px'>SUCCESS</span> &nbsp;2026-12-06 19:41</p><tab=
+le><tr><td style=3D'padding:4px 12px 4px 0;color:#57606a'>Scraped</td><td sty=
+le=3D'padding:4px 0'><b>20</b></td></tr><tr><td style=3D'padding:4px 12px 4px=
+ 0;color:#57606a'>Rejected / duplicates</td><td style=3D'padding:4px 0'><b>0 =
+/ 0</b></td></tr><tr><td style=3D'padding:4px 12px 4px 0;color:#57606a'>Inser=
+ted</td><td style=3D'padding:4px 0'><b>20</b></td></tr><tr><td style=3D'paddi=
+ng:4px 12px 4px 0;color:#57606a'>Updated</td><td style=3D'padding:4px 0'><b>0=
+</b></td></tr><tr><td style=3D'padding:4px 12px 4px 0;color:#57606a'>Unchange=
+d</td><td style=3D'padding:4px 0'><b>0</b></td></tr><tr><td style=3D'padding:=
+4px 12px 4px 0;color:#57606a'>Total books in DB</td><td style=3D'padding:4px =
+0'><b>20</b></td></tr><tr><td style=3D'padding:4px 12px 4px 0;color:#57606a'>=
+Verification</td><td style=3D'padding:4px 0'><b>21/21 checks passed</b></td><=
+/tr><tr><td style=3D'padding:4px 12px 4px 0;color:#57606a'>Duration</td><td s=
+tyle=3D'padding:4px 0'><b>154.6s</b></td></tr><tr><td style=3D'padding:4px 12=
+px 4px 0;color:#57606a'>Trigger</td><td style=3D'padding:4px 0'><b>manual</b>=
+</td></tr></table><p style=3D'color:#57606a;font-size:12px'>Run log attached.=
+</p></div>
+
+--===============7069321259425412326==--
+
+--===============3921775763515201223==
+Content-Type: text/plain
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="run_05ccbd54.log"
+MIME-Version: 1.0
+
+MjAyNi0xMi0wNiAxOTo0MTowMSBJTkZPICAgIFtwaXBlbGluZV0gPT09IHBpcGVsaW5lIHJ1biAw
+NWNjYmQ1NCBzdGFydGVkICh0cmlnZ2VyPW1hbnVhbCkgPT09CjIwMjYtMTItMDYgMTk6NDE6MDEg
+SU5GTyAgICBbcGlwZWxpbmVdIHN0YWdlICdleHRyYWN0JyBzdGFydGVkCjIwMjYtMTItMDYgMTk6
+NDE6MTIgV0FSTklORyBbdXJsbGliMy5jb25uZWN0aW9ucG9vbF0gUmV0cnlpbmcgKFJldHJ5KHRv
+dGFsPTMsIGNvbm5lY3Q9Tm9uZSwgcmVhZD1Ob25lLCByZWRpcmVjdD1Ob25lLCBzdGF0dXM9Tm9u
+ZSkpIGFmdGVyIGNvbm5lY3Rpb24gYnJva2VuIGJ5ICdDb25uZWN0VGltZW91dEVycm9yKDxIVFRQ
+U0Nvbm5lY3Rpb24oaG9zdD0nYm9va3MudG9zY3JhcGUuY29tJywgcG9ydD00NDMpIGF0IDB4MWMw
+Yjk0YWExZDA+LCAnQ29ubmVjdGlvbiB0byBib29rcy50b3NjcmFwZS5jb20gdGltZWQgb3V0LiAo
+Y29ubmVjdCB0aW1lb3V0PTEwKScpJzogL3JvYm90cy50eHQKMjAyNi0xMi0wNiAxOTo0MToyNCBX
+QVJOSU5HIFt1cmxsaWIzLmNvbm5lY3Rpb25wb29sXSBSZXRyeWluZyAoUmV0cnkodG90YWw9Miwg
+Y29ubmVjdD1Ob25lLCByZWFkPU5vbmUsIHJlZGlyZWN0PU5vbmUsIHN0YXR1cz1Ob25lKSkgYWZ0
+ZXIgY29ubmVjdGlvbiBicm9rZW4gYnkgJ0Nvbm5lY3RUaW1lb3V0RXJyb3IoPEhUVFBTQ29ubmVj
+dGlvbihob3N0PSdib29rcy50b3NjcmFwZS5jb20nLCBwb3J0PTQ0MykgYXQgMHgxYzBiOTRhYTkx
+MD4sICdDb25uZWN0aW9uIHRvIGJvb2tzLnRvc2NyYXBlLmNvbSB0aW1lZCBvdXQuIChjb25uZWN0
+IHRpbWVvdXQ9MTApJyknOiAvcm9ib3RzLnR4dAoyMDI2LTEyLTA2IDE5OjQxOjI4IFdBUk5JTkcg
+W3VybGxpYjMuY29ubmVjdGlvbnBvb2xdIFJldHJ5aW5nIChSZXRyeSh0b3RhbD0xLCBjb25uZWN0
+PU5vbmUsIHJlYWQ9Tm9uZSwgcmVkaXJlY3Q9Tm9uZSwgc3RhdHVzPU5vbmUpKSBhZnRlciBjb25u
+ZWN0aW9uIGJyb2tlbiBieSAnTmFtZVJlc29sdXRpb25FcnJvcigiSFRUUFNDb25uZWN0aW9uKGhv
+c3Q9J2Jvb2tzLnRvc2NyYXBlLmNvbScsIHBvcnQ9NDQzKTogRmFpbGVkIHRvIHJlc29sdmUgJ2Jv
+b2tzLnRvc2NyYXBlLmNvbScgKFtFcnJubyAxMTAwMV0gZ2V0YWRkcmluZm8gZmFpbGVkKSIpJzog
+L3JvYm90cy50eHQKMjAyNi0xMi0wNiAxOTo0MTozNiBXQVJOSU5HIFt1cmxsaWIzLmNvbm5lY3Rp
+b25wb29sXSBSZXRyeWluZyAoUmV0cnkodG90YWw9MCwgY29ubmVjdD1Ob25lLCByZWFkPU5vbmUs
+IHJlZGlyZWN0PU5vbmUsIHN0YXR1cz1Ob25lKSkgYWZ0ZXIgY29ubmVjdGlvbiBicm9rZW4gYnkg
+J05hbWVSZXNvbHV0aW9uRXJyb3IoIkhUVFBTQ29ubmVjdGlvbihob3N0PSdib29rcy50b3NjcmFw
+ZS5jb20nLCBwb3J0PTQ0Myk6IEZhaWxlZCB0byByZXNvbHZlICdib29rcy50b3NjcmFwZS5jb20n
+IChbRXJybm8gMTEwMDFdIGdldGFkZHJpbmZvIGZhaWxlZCkiKSc6IC9yb2JvdHMudHh0CjIwMjYt
+MTItMDYgMTk6NDE6NTIgSU5GTyAgICBbc2NyYXBlcl0gUGFnZSAxOiBodHRwczovL2Jvb2tzLnRv
+c2NyYXBlLmNvbS9jYXRhbG9ndWUvcGFnZS0xLmh0bWwKMjAyNi0xMi0wNiAxOTo0MjowNyBXQVJO
+SU5HIFt1cmxsaWIzLmNvbm5lY3Rpb25wb29sXSBSZXRyeWluZyAoUmV0cnkodG90YWw9MywgY29u
+bmVjdD1Ob25lLCByZWFkPU5vbmUsIHJlZGlyZWN0PU5vbmUsIHN0YXR1cz1Ob25lKSkgYWZ0ZXIg
+Y29ubmVjdGlvbiBicm9rZW4gYnkgJ0Nvbm5lY3RUaW1lb3V0RXJyb3IoPEhUVFBTQ29ubmVjdGlv
+bihob3N0PSdib29rcy50b3NjcmFwZS5jb20nLCBwb3J0PTQ0MykgYXQgMHgxYzBiOTRhYTkxMD4s
+ICdDb25uZWN0aW9uIHRvIGJvb2tzLnRvc2NyYXBlLmNvbSB0aW1lZCBvdXQuIChjb25uZWN0IHRp
+bWVvdXQ9MTUuMCknKSc6IC9jYXRhbG9ndWUvcGFnZS0xLmh0bWwKMjAyNi0xMi0wNiAxOTo0Mjoy
+NCBXQVJOSU5HIFt1cmxsaWIzLmNvbm5lY3Rpb25wb29sXSBSZXRyeWluZyAoUmV0cnkodG90YWw9
+MiwgY29ubmVjdD1Ob25lLCByZWFkPU5vbmUsIHJlZGlyZWN0PU5vbmUsIHN0YXR1cz1Ob25lKSkg
+YWZ0ZXIgY29ubmVjdGlvbiBicm9rZW4gYnkgJ0Nvbm5lY3RUaW1lb3V0RXJyb3IoPEhUVFBTQ29u
+bmVjdGlvbihob3N0PSdib29rcy50b3NjcmFwZS5jb20nLCBwb3J0PTQ0MykgYXQgMHgxYzBiOTRh
+YmE5MD4sICdDb25uZWN0aW9uIHRvIGJvb2tzLnRvc2NyYXBlLmNvbSB0aW1lZCBvdXQuIChjb25u
+ZWN0IHRpbWVvdXQ9MTUuMCknKSc6IC9jYXRhbG9ndWUvcGFnZS0xLmh0bWwKMjAyNi0xMi0wNiAx
+OTo0Mjo1MSBXQVJOSU5HIFt1cmxsaWIzLmNvbm5lY3Rpb25wb29sXSBSZXRyeWluZyAoUmV0cnko
+dG90YWw9MSwgY29ubmVjdD1Ob25lLCByZWFkPU5vbmUsIHJlZGlyZWN0PU5vbmUsIHN0YXR1cz1O
+b25lKSkgYWZ0ZXIgY29ubmVjdGlvbiBicm9rZW4gYnkgJ1JlYWRUaW1lb3V0RXJyb3IoIkhUVFBT
+Q29ubmVjdGlvblBvb2woaG9zdD0nYm9va3MudG9zY3JhcGUuY29tJywgcG9ydD00NDMpOiBSZWFk
+IHRpbWVkIG91dC4gKHJlYWQgdGltZW91dD0xNS4wKSIpJzogL2NhdGFsb2d1ZS9wYWdlLTEuaHRt
+bAoyMDI2LTEyLTA2IDE5OjQzOjE0IElORk8gICAgW3NjcmFwZXJdIFBhZ2UgMjogaHR0cHM6Ly9i
+b29rcy50b3NjcmFwZS5jb20vY2F0YWxvZ3VlL3BhZ2UtMi5odG1sCjIwMjYtMTItMDYgMTk6NDM6
+MzUgRVJST1IgICBbc2NyYXBlcl0gUmVxdWVzdCBmYWlsZWQgZm9yIGh0dHBzOi8vYm9va3MudG9z
+Y3JhcGUuY29tL2NhdGFsb2d1ZS9wYWdlLTIuaHRtbDogSFRUUFNDb25uZWN0aW9uUG9vbChob3N0
+PSdib29rcy50b3NjcmFwZS5jb20nLCBwb3J0PTQ0Myk6IFJlYWQgdGltZWQgb3V0LgoyMDI2LTEy
+LTA2IDE5OjQzOjM1IEVSUk9SICAgW3NjcmFwZXJdIFN0b3BwaW5nOiBjb3VsZCBub3QgbG9hZCBw
+YWdlIDIKMjAyNi0xMi0wNiAxOTo0MzozNSBJTkZPICAgIFtzY3JhcGVyXSBEb25lOiAyIHBhZ2Vz
+LCAyMCB1bmlxdWUgcmVjb3JkcwoyMDI2LTEyLTA2IDE5OjQzOjM1IElORk8gICAgW3BpcGVsaW5l
+XSBzY3JhcGVkIDIwIHJlY29yZHMgLT4gZGF0YVxyYXdcYm9va3NfMjAyNjEyMDZfMTk0MzM1Lmpz
+b24KMjAyNi0xMi0wNiAxOTo0MzozNSBJTkZPICAgIFtwaXBlbGluZV0gc3RhZ2UgJ2V4dHJhY3Qn
+IGZpbmlzaGVkIGluIDE1NC40NXMKMjAyNi0xMi0wNiAxOTo0MzozNSBJTkZPICAgIFtwaXBlbGlu
+ZV0gc3RhZ2UgJ3RyYW5zZm9ybV9sb2FkJyBzdGFydGVkCjIwMjYtMTItMDYgMTk6NDM6MzUgSU5G
+TyAgICBbcGlwZWxpbmVdIGxvYWRlZDogMjAgaW5zZXJ0ZWQsIDAgdXBkYXRlZCwgMCB1bmNoYW5n
+ZWQsIDAgcmVqZWN0ZWQKMjAyNi0xMi0wNiAxOTo0MzozNSBJTkZPICAgIFtwaXBlbGluZV0gc3Rh
+Z2UgJ3RyYW5zZm9ybV9sb2FkJyBmaW5pc2hlZCBpbiAwLjEwcwoyMDI2LTEyLTA2IDE5OjQzOjM1
+IElORk8gICAgW3BpcGVsaW5lXSBzdGFnZSAndmVyaWZ5JyBzdGFydGVkCjIwMjYtMTItMDYgMTk6
+NDM6MzUgSU5GTyAgICBbcGlwZWxpbmVdIHZlcmlmaWNhdGlvbjogMjEvMjEgY2hlY2tzIHBhc3Nl
+ZAoyMDI2LTEyLTA2IDE5OjQzOjM1IElORk8gICAgW3BpcGVsaW5lXSBzdGFnZSAndmVyaWZ5JyBm
+aW5pc2hlZCBpbiAwLjAxcwoyMDI2LTEyLTA2IDE5OjQzOjM1IElORk8gICAgW3BpcGVsaW5lXSBz
+dGFnZSAncmVwb3J0JyBzdGFydGVkCjIwMjYtMTItMDYgMTk6NDM6MzUgSU5GTyAgICBbcGlwZWxp
+bmVdIHN0YWdlICdyZXBvcnQnIGZpbmlzaGVkIGluIDAuMDBzCjIwMjYtMTItMDYgMTk6NDM6MzUg
+SU5GTyAgICBbcGlwZWxpbmVdID09PSBwaXBlbGluZSBydW4gMDVjY2JkNTQgZmluaXNoZWQ6IFNV
+Q0NFU1MgaW4gMTU0LjZzID09PQ==
+
+--===============3921775763515201223==--
