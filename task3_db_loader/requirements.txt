@@ -1,0 +1,4 @@
+SQLAlchemy>=2.0
+pytest>=8.0
+# Optional, only for PostgreSQL:
+# psycopg2-binary>=2.9

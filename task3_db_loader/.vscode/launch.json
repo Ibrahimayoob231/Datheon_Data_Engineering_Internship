@@ -1,0 +1,25 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Load v1 (Task 1 CSV)",
+      "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/main.py",
+      "args": ["load", "--input", "data/sample_books_v1.csv"], "console": "integratedTerminal"
+    },
+    {
+      "name": "Load v2 (shows upserts)",
+      "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/main.py",
+      "args": ["load", "--input", "data/sample_books_v2.csv"], "console": "integratedTerminal"
+    },
+    {
+      "name": "Verify database",
+      "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/main.py",
+      "args": ["verify"], "console": "integratedTerminal"
+    },
+    {
+      "name": "Report",
+      "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/main.py",
+      "args": ["report"], "console": "integratedTerminal"
+    }
+  ]
+}

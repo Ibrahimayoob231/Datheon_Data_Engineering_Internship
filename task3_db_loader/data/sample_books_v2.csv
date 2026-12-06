@@ -1,0 +1,16 @@
+title,price,rating,in_stock,url
+A Light in the Attic,44.99,3,True,https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html
+Tipping the Velvet,53.74,1,True,https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html
+Soumission,38.50,1,True,https://books.toscrape.com/catalogue/soumission_998/index.html
+Sharp Objects,47.82,4,False,https://books.toscrape.com/catalogue/sharp-objects_997/index.html
+Sapiens: A Brief History of Humankind,54.23,5,True,https://books.toscrape.com/catalogue/sapiens_996/index.html
+The Requiem Red,19.99,1,True,https://books.toscrape.com/catalogue/the-requiem-red_995/index.html
+The Dirty Little Secrets of Getting Your Dream Job,33.34,4,True,https://books.toscrape.com/catalogue/dirty-secrets_994/index.html
+The Coming Woman,17.93,3,True,https://books.toscrape.com/catalogue/the-coming-woman_993/index.html
+The Boys in the Boat,22.60,4,True,https://books.toscrape.com/catalogue/the-boys-in-the-boat_992/index.html
+The Black Maria,52.15,1,False,https://books.toscrape.com/catalogue/the-black-maria_991/index.html
+Starving Hearts,13.99,2,True,https://books.toscrape.com/catalogue/starving-hearts_990/index.html
+Shakespeare's Sonnets,20.66,4,True,https://books.toscrape.com/catalogue/shakespeares-sonnets_989/index.html
+The Pragmatic Programmer,29.99,5,True,https://books.toscrape.com/catalogue/pragmatic-programmer_977/index.html
+Fluent Python,44.50,4,True,https://books.toscrape.com/catalogue/fluent-python_976/index.html
+Book With Missing Price,,3,True,https://books.toscrape.com/catalogue/missing-price_975/index.html
